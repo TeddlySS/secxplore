@@ -1,3 +1,5 @@
+import { supabase } from './supabaseClient.js';
+import { setupNavUser } from './navAuth.js';
 // State Management
 let userData = {
     id: 1,

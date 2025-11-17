@@ -1,4 +1,6 @@
-// Create floating particles
+import { supabase } from './supabaseClient.js';
+import { setupNavUser } from './navAuth.js';
+
 function createParticles() {
     const particlesContainer = document.getElementById('particles');
     
@@ -276,6 +278,8 @@ function setupScrollAnimations() {
 document.addEventListener('DOMContentLoaded', function() {
     // Create particles
     createParticles();
+
+    setupNavUser();
     
     // Create initial leaderboard
     createLeaderboard();

@@ -21,10 +21,22 @@
                 <span>secXplore</span>
             </div>
             <div class="nav-links">
-                <a href="main.html" class="nav-link">Home</a>
+                <a href="home.html" class="nav-link">Home</a>
                 <a href="main.html" class="nav-link">Challenges</a>
                 <a href="leaderboard.html" class="nav-link">Scoreboard</a>
-                <a href="login.html" class="nav-link sign-in-btn">Sign in</a>
+
+                <div class="nav-user-area">
+                    <!-- โหมด guest -->
+                    <a href="login.html" class="nav-link sign-in-btn" id="navSignInBtn">
+                        Sign In
+                    </a>
+
+                    <!-- โหมดที่ล็อกอินแล้ว -->
+                    <a href="profile.html" class="nav-link profile-pill" id="navProfileBtn" style="display:none">
+                        <img src="" alt="avatar" class="nav-avatar" id="navAvatar">
+                        <span id="navUsername">@user</span>
+                    </a>
+                </div>
             </div>
         </div>
     </nav>

@@ -171,6 +171,52 @@ nav {
     box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4) !important;
     background: linear-gradient(45deg, var(--secondary), var(--primary)) !important;
 }
+.nav-user-area {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* avatar ปุ่มด้านขวา */
+.profile-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(0, 255, 136, 0.15);
+    border: 1px solid rgba(0, 255, 136, 0.6);
+    text-decoration: none;
+    color: var(--light);
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.profile-pill:hover {
+    background: rgba(0, 255, 136, 0.25);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 255, 136, 0.4);
+}
+
+.nav-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary);
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
+}
+
+#navUsername {
+    max-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.9rem;
+    color: var(--light);
+    opacity: 0.9;
+}
+
 
 /* Main Content */
 .main-content {

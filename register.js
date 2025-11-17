@@ -1,6 +1,6 @@
 // register.js
 import { supabase } from './supabaseClient.js';
-
+import { setupNavUser } from './navAuth.js';
 // ---------- UI: particles ----------
 function createParticles() {
   const particlesContainer = document.getElementById('particles');

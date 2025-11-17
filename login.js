@@ -1,6 +1,6 @@
 // login.js
 import { supabase } from './supabaseClient.js';
-
+import { setupNavUser } from './navAuth.js';
 // ---------- UI helper เล็ก ๆ ----------
 function createParticles() {
   const container = document.getElementById('particles');
@@ -83,7 +83,7 @@ async function handleLogin(e) {
     );
 
     // ไปหน้า main
-    window.location.href = 'main.html';
+    window.location.href = 'home.html';
   } catch (err) {
     console.error(err);
     showMessage(err.message || 'เกิดข้อผิดพลาดในการเข้าสู่ระบบ');
@@ -106,7 +106,7 @@ async function signInWithGoogle() {
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: {
-        redirectTo: 'https://secxplore.site/main.html',
+        redirectTo: 'https://secxplore.site/home.html',
       },
     });
 
@@ -131,7 +131,7 @@ async function checkExistingSession() {
   const { data, error } = await supabase.auth.getSession();
   if (!error && data.session) {
     // ถ้ามี session อยู่แล้ว ส่งไป main ได้เลย
-    window.location.href = 'main.html';
+    window.location.href = 'home.html';
   }
 }
 

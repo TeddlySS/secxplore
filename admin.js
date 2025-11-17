@@ -1,5 +1,6 @@
-const API_BASE = '/api'; // Change to your API endpoint
 
+import { supabase } from './supabaseClient.js';
+import { setupNavUser } from './navAuth.js';
 const state = {
     currentSection: 'dashboard',
     challenges: [],

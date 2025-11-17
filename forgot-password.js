@@ -1,3 +1,6 @@
+import { supabase } from './supabaseClient.js';
+import { setupNavUser } from './navAuth.js';
+
 // Create floating particles
 function createParticles() {
     const particlesContainer = document.getElementById('particles');
